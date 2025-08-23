@@ -4,7 +4,7 @@ const Banner = ({ title, author, url }) => {
   return (
     <div
       className="rounded-2 banner-container"
-      style={{ backgroundImage: { url } }}
+      style={{ backgroundImage:`url(${url})` }}
     >
       <div className="row mx-0 h-100 align-content-end pb-3 details">
         <div className="col-7 left">

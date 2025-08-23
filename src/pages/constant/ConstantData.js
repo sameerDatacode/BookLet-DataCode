@@ -49,28 +49,28 @@ export const CompletedComics = [
     title: "The Flash, Vol 1",
     description: "A Flash vol 1 description is a brief summary of a book's plot,characters, and themes.It helps readers get a sense of whatthe book is about.Book descriptions are often found on theback cover of the book, or on retailer websites.",
     author: "joshua Williamson",
-    url: "src/assets/images/01.png",
+    url: "/images/01.png",
   },
   {
     id: 2,
     title: "Titans Vol 2",
     description: "A flash vol 2 description is a brief summary of a book's plot,characters, and themes.It helps readers get a sense of whatthe book is about.Book descriptions are often found on theback cover of the book, or on retailer websites.",
     author: "Andrew Robinson",
-    url: "src/assets/images/02.png"
+    url: "/images/02.png"
   },
   {
     id: 3,
     title: "Harly Quinn, Vol 1",
     description: "A Harly Quinn description is a brief summary of a book's plot,characters, and themes.It helps readers get a sense of whatthe book is about.Book descriptions are often found on theback cover of the book, or on retailer websites.",
     author: "Jimmy Palmiotti",
-    url: "src/assets/images/03.png",
+    url: "/images/03.png",
   },
   {
     id: 4,
     title: "Suicide Squad #8",
     description: "A suicide description is a brief summary of a book's plot,characters, and themes.It helps readers get a sense of whatthe book is about.Book descriptions are often found on theback cover of the book, or on retailer websites.",
     author: "Tom Taylor",
-    url: "src/assets/images/04.png"
+    url: "/images/04.png"
   }
 ];
 
@@ -78,7 +78,7 @@ export const bannerDetails = {
   id: 1,
   title: "Batman: The Dark Knight",
   author: "Frank Miler",
-  url: "src/assets/images/banner.png"
+  url: "/images/banner.png"
 }
 
 export const ChapterProgress = [
@@ -118,5 +118,5 @@ export const currentBook = {
   progress: 36,
   title: "Kobra Kai: Ultimate",
   description: "A batman description is a brief summary of a book's plot,characters, and themes.It helps readers get a sense of whatthe book is about.Book descriptions are often found on theback cover of the book, or on retailer websites.",
-  url: "src/assets/images/05.png",
+  url: "/images/05.png",
 }

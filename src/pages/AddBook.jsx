@@ -14,7 +14,7 @@ const AddBook = () => {
     author: "",
     pages: "",
     description:"",
-    url: "../src/assets/images/01.png",
+    url: "/images/01.png",
   });
 
   useEffect(() => {

@@ -12,7 +12,7 @@ const Dashboard = () => {
   const Books = useSelector((state) => state.books.list);
 
   useEffect(() => {
-    document.title = "Dashboard - Booklet"; // set the page title
+    document.title = "Dashboard - Booklet"; 
   }, []);
 
   return (

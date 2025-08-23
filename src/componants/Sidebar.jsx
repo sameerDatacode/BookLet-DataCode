@@ -24,10 +24,10 @@ const Sidebar = ({id}) => {
       <div className="catelog mt-md-0 mt-3">
         <div
           className={`rounded-4 ${
-            location.pathname == "/dashboard" ? "selected-category" : ""
+            location.pathname == "/" ? "selected-category" : ""
           }`}
           role="button"
-          onClick={() => navigate("/dashboard")}
+          onClick={() => navigate("/")}
         >
           <FaBox className="mx-3 my-lg-3 my-3 fs-6" />
           Dashboard
