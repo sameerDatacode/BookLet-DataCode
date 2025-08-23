@@ -64,11 +64,9 @@ booklet-website/
 ```
 
 
-##📓 Pre-Requisites
-List all the pre-requisites the system needs to develop this project.
-
-NodeJs
-NPM
+## Pre-Requisites
+- NodeJs
+- NPM
 
 
 ## ⚙️ Getting Started
