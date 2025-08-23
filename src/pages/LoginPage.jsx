@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import background from "../assets/images/01.png"
 import "../assets/scss/style.scss";
 const LoginPage = () => {
   const [loginDetails, setLoginDetails] = useState({
@@ -66,7 +67,7 @@ const LoginPage = () => {
           </form>
         </div>
       </div>
-      <div className="col-md-6 col-12 right"></div>
+      <div className="col-md-6 col-12 right" style={{backgroundImage:`url(${background})`}}></div>
     </div>
   );
 };

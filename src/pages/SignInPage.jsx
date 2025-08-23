@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import background from '../assets/images/banner.png'
 
 const SignInPage = () => {
   const [signInDetails, setSignInDetails] = useState({
@@ -66,7 +67,7 @@ const SignInPage = () => {
           </form>
         </div>
       </div>
-      <div className="col-md-6 col-12 right signin-right"></div>
+      <div className="col-md-6 col-12 right signin-right" style={{backgroundImage:`url(${background})`}}></div>
     </div>
   );
 };
