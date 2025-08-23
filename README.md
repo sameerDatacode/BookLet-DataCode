@@ -1,12 +1,106 @@
-# React + Vite
+# 📚 Booklet Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web application built with **Vite + React + Redux** that allows users to manage their personal collection of books.  
+You can **add books**, **add chapters inside each book**, and **track reading progress** for every chapter.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📖 **Add Books** – Create your own digital library.
+- 📑 **Add Chapters** – Organize chapters inside each book.
+- ✅ **Track Progress** – Mark chapters as completed and monitor overall book progress.
+- 🗑 **Delete Chapters** – Remove unwanted chapters from a book.
+- ✏️ **Update Chapter Details** – Edit chapter name or progress status.
+- 📊 **Progress Overview** – See how much of a book you’ve finished.
+- ⚡ **Fast & Lightweight** – Built with **Vite** for blazing-fast development.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🖼️ Screenshots
+
+> Replace the below placeholders with actual screenshots from your project.
+
+### 📌 Home / Book List Page
+![Book List Screenshot](./screenshots/book-list.png)
+
+### 📌 Add Chapter Modal
+![Add Chapter Screenshot](./screenshots/add-chapter.png)
+
+### 📌 Progress Tracking
+![Progress Screenshot](./screenshots/progress.png)
+
+---
+
+## 🎥 Demo
+
+🔗 Live Demo: [Click Here](https://boolet.netlify.app/)  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Redux, SCSS
+- **Build Tool:** Vite
+- **State Management:** Redux Toolkit
+- **Styling:** SCSS + Reactstrap
+
+---
+
+## 📂 Project Structure
+
+```bash
+booklet-website/
+│── src/
+│   ├── assets/        # Images & SCSS files
+│   ├── components/    # Reusable UI components
+│   ├── pages/         # Pages like BookList, ChapterList
+│   ├── redux/         # Redux slices (bookSlice.js)
+│   ├── App.jsx        # Main app component
+│   └── main.jsx       # Entry point
+│── public/            # Static assets
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+Follow these steps to run the project locally:
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/sameerDatacode/BookLet-DataCode
+cd Booklet-Datacode
+```
+### 2. Install Dependencies
+```bash
+npm i
+```
+### 3. Run developement server
+```bash
+npm run dev
+```
+The app will be available at : http://localhost:5173
+
+### 4. Build for production
+```bash
+npm run build
+```
+### 5. Preview production build
+```bash
+npm run preview
+```
+---
+📌 Usage
+
+Add a new book from the Book List Page.
+
+Open the book and add chapters.
+
+Track your reading by marking chapters as completed.
+
+View overall progress for each book.
+
