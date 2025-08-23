@@ -17,8 +17,6 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 
 ## 🖼️ Screenshots
 
-> Replace the below placeholders with actual screenshots from your project.
-
 ### 📌 Home / Book List Page
 <img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/02889729-e639-48b4-b255-f4b4e820914a" />
 
