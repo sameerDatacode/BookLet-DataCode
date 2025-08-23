@@ -201,6 +201,21 @@ $highlight-font: #4a83f6;
     .cu-btn {
       font-family: $font-stack;
     }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: white;
+      opacity: 0.5;
+    }
+  }
+}
+
+.add-chapter-container {
+  .modal {
+    .form-control::placeholder {
+      color: white !important;
+      opacity:1;
+    }
   }
 }
 

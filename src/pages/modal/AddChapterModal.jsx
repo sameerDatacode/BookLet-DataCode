@@ -37,62 +37,64 @@ const AddChapterModal = ({ book, modalTitle, chapter, showModal, onClose }) => {
   };
 
   return (
-    <Modal className="modal" isOpen={showModal} centered>
-      <ModalHeader
-        className="title"
-        style={{ background: "#282837", color: "white" }}
-      >
-        {modalTitle}
-      </ModalHeader>
-      <ModalBody style={{ background: "#282837" }}>
-        <form>
-          <div className="form-group">
-            <label htmlFor="chapterNo">Chapter No.*</label>
-            <input
-              type="number"
-              name="chapterNo"
-              value={
-                chapterDetails.chapterNo > 0 ? chapterDetails.chapterNo : ""
-              }
-              className="form-control mb-md-4 mb-2 cu-input"
-              placeholder="Chapter No"
-              onChange={handleChange}
-            />
-          </div>
-          <div className="form-group">
-            <label htmlFor="chapterTitle">Chapter Title* </label>
-            <input
-              type="text"
-              name="title"
-              value={chapterDetails.title}
-              className="form-control mb-md-4 mb-2 cu-input"
-              placeholder="Chapter Title"
-              onChange={handleChange}
-            />
-          </div>
-          <div className="form-group">
-            <label htmlFor="chapterEndDate">Chapter EndDate*</label>
-            <input
-              type="date"
-              name="endDate"
-              value={chapterDetails.endDate}
-              className="form-control mb-md-4 mb-3 cu-input"
-              placeholder="e.g. 10/12/2027"
-              onChange={handleChange}
-              min={new Date().toISOString().split("T")[0]}
-            />
-          </div>
-        </form>
-      </ModalBody>
-      <ModalFooter style={{ background: "#282837" }}>
-        <Button color="primary" onClick={handleSubmit}>
-          Save Changes
-        </Button>
-        <Button color="secondary" onClick={onClose}>
-          Cancel
-        </Button>
-      </ModalFooter>
-    </Modal>
+    <div className="add-chapter-container">
+      <Modal className="modal" isOpen={showModal} centered>
+        <ModalHeader
+          className="title"
+          style={{ background: "#282837", color: "white" }}
+        >
+          {modalTitle}
+        </ModalHeader>
+        <ModalBody style={{ background: "#282837" }}>
+          <form>
+            <div className="form-group">
+              <label htmlFor="chapterNo">Chapter No.*</label>
+              <input
+                type="number"
+                name="chapterNo"
+                value={
+                  chapterDetails.chapterNo > 0 ? chapterDetails.chapterNo : ""
+                }
+                className="form-control mb-md-4 mb-2"
+                placeholder="Chapter No"
+                onChange={handleChange}
+              />
+            </div>
+            <div className="form-group">
+              <label htmlFor="chapterTitle">Chapter Title* </label>
+              <input
+                type="text"
+                name="title"
+                value={chapterDetails.title}
+                className="form-control mb-md-4 mb-2"
+                placeholder="Chapter Title"
+                onChange={handleChange}
+              />
+            </div>
+            <div className="form-group">
+              <label htmlFor="chapterEndDate">Chapter EndDate*</label>
+              <input
+                type="date"
+                name="endDate"
+                value={chapterDetails.endDate}
+                className="form-control mb-md-4 mb-3"
+                placeholder="e.g. 10/12/2027"
+                onChange={handleChange}
+                min={new Date().toISOString().split("T")[0]}
+              />
+            </div>
+          </form>
+        </ModalBody>
+        <ModalFooter style={{ background: "#282837" }}>
+          <Button color="primary" onClick={handleSubmit}>
+            Save Changes
+          </Button>
+          <Button color="secondary" onClick={onClose}>
+            Cancel
+          </Button>
+        </ModalFooter>
+      </Modal>
+    </div>
   );
 };
 

@@ -156,6 +156,25 @@
 .create-book-container .login-form .cu-btn {
   font-family: "Montserrat", sans-serif;
 }
+.create-book-container .login-form input::-moz-placeholder, .create-book-container .login-form textarea::-moz-placeholder {
+  color: white;
+  opacity: 0.5;
+}
+.create-book-container .login-form input::placeholder,
+.create-book-container .login-form textarea::placeholder {
+  color: white;
+  opacity: 0.5;
+}
+
+.add-chapter-container .modal .form-control::-moz-placeholder {
+  color: white !important;
+  opacity: 1;
+}
+
+.add-chapter-container .modal .form-control::placeholder {
+  color: white !important;
+  opacity: 1;
+}
 
 .book-page-container .right-section .hero-section {
   margin-top: 5vh;
@@ -175,27 +194,23 @@
 .book-page-container .right-section .last-section .chapter-progress-heading .chapter-heading {
   font-family: "Montserrat", sans-serif;
 }
-.book-page-container .right-section .modal {
-  top: 20vh;
-  width: 40vw;
-  left: 30vw;
-  height: -moz-max-content;
-  height: max-content;
-}
-@media (max-width: 960px) {
-  .book-page-container .right-section .modal {
-    top: 20vh;
-    height: 50vh;
-    left: 10vw;
-    width: 80vw;
-    margin: auto;
-  }
+.book-page-container .right-section .last-section .heading {
+  width: 68vw;
 }
 
 .progress-container .progress-bar {
   top: 7vh;
   left: 7%;
   right: 7%;
+}
+
+.modal .title {
+  color: white;
+}
+
+.modal .form-group input {
+  background-color: transparent;
+  color: white;
 }
 
 @media (min-width: 768px) and (max-width: 992px) {
@@ -236,5 +251,10 @@
 @media (min-width: 200px) and (max-width: 768px) and (max-width: 576px) {
   .banner-container .details .right .btn {
     font-size: 0.6rem;
+  }
+}
+@media (min-width: 200px) and (max-width: 768px) {
+  .book-page-container .right-section .last-section .heading {
+    width: 100%;
   }
 }/*# sourceMappingURL=style.css.map */

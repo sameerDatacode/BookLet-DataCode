@@ -14,7 +14,7 @@ const AddBook = () => {
     author: "",
     pages: "",
     description:"",
-    url: "src/assets/images/01.png",
+    url: "../src/assets/images/01.png",
   });
 
   useEffect(() => {
@@ -33,9 +33,9 @@ const AddBook = () => {
       setBookDetails({
         title: "",
         author: "",
-        pages: "",
-        description:"",
-        url: "src/assets/images/01.png",
+        pages: 0,
+        description: "",
+        url: "",
       });
     }
     navigate("/mycollection");
@@ -93,7 +93,7 @@ const AddBook = () => {
               <div className="form-group">
                 <label htmlFor="exampleInputPages">No. of Pages</label>
                 <input
-                  type="text"
+                  type="number"
                   name="pages"
                   value={bookDetails.pages}
                   className="form-control mb-4 p-2 cu-input"

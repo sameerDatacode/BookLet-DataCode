@@ -67,21 +67,17 @@ const bookSlice = createSlice({
         },
         deleteChapter:(state,action) =>{
             const {bookId, chapterNo} = action.payload;
-
             const book = state.list.find(book => book.id == bookId);
             if(book)
             {
-                book.chapters = book.chapters.filter((chapter)=>{
-                    chapter.chapterNo != chapterNo;
-                })
+                book.chapters = book.chapters.filter(
+                    (chapter)=>chapter.chapterNo != chapterNo
+                )
             }
-
         },
         updateChapterStatus: (state, action) => {
             const { bookId, chapterNo } = action.payload;
-
             const book = state.list.find(book => bookId == book.id)
-
             if (book) {
                 const chapter = book.chapters.find(item => item.chapterNo == chapterNo)
                 chapter.status = "completed"
