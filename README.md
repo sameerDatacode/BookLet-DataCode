@@ -96,11 +96,11 @@ npm run preview
 ---
 ## 📌Usage
 
-Add a new book from the Book List Page.
+- Add a new book from the Book List Page.
 
-Open the book and add chapters.
+- Open the book and add chapters.
 
-Track your reading by marking chapters as completed.
+- Track your reading by marking chapters as completed.
 
-View overall progress for each book.
+- View overall progress for each book.
 
