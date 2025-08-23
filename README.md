@@ -3,7 +3,7 @@
 A web application built with **Vite + React + Redux** that allows users to manage their personal collection of books.  
 You can **add books**, **add chapters inside each book**, and **track reading progress** for every chapter.
 
----
+
 
 ## 🚀 Features
 
@@ -14,8 +14,6 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 - ✏️ **Update Chapter Details** – Edit chapter name or progress status.
 - 📊 **Progress Overview** – See how much of a book you’ve finished.
 - ⚡ **Fast & Lightweight** – Built with **Vite** for blazing-fast development.
-
----
 
 ## 🖼️ Screenshots
 
@@ -32,13 +30,13 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 ### 📌 Progress Tracking
 <img width="500" height="800" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
 
----
+
 
 ## 🎥 Demo
 
 🔗 Live Demo: [Click Here](https://boolet.netlify.app/)  
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -47,7 +45,6 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 - **State Management:** Redux Toolkit
 - **Styling:** SCSS + Reactstrap
 
----
 
 ## 📂 Project Structure
 
@@ -66,13 +63,13 @@ booklet-website/
 │── README.md
 ```
 
----
+
 ##📓 Pre-Requisites
 List all the pre-requisites the system needs to develop this project.
 
 NodeJs
 NPM
----
+
 
 ## ⚙️ Getting Started
 
