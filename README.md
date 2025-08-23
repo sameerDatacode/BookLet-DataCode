@@ -26,11 +26,11 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 
 
 ### 📌 Add Chapter Modal
-<img width="800" height="800" alt="Screenshot (1079)" src="https://github.com/user-attachments/assets/cac49db0-40ce-4878-9ffa-1dffb96232b1" />
+<img width="500" height="800" alt="Screenshot (1079)" src="https://github.com/user-attachments/assets/cac49db0-40ce-4878-9ffa-1dffb96232b1" />
 
 
 ### 📌 Progress Tracking
-<img width="1920" height="1080" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
+<img width="50" height="800" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
 
 ---
 
