@@ -30,7 +30,7 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 
 
 ### 📌 Progress Tracking
-<img width="50" height="800" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
+<img width="500" height="800" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
 
 ---
 
