@@ -7,7 +7,7 @@ const LoginPage = () => {
   });
 
   useEffect(() => {
-    document.title = "Login - Booklet"; // set the page title
+    document.title = "Login - Booklet";
   }, []);
 
   const handleChange = (e) => {

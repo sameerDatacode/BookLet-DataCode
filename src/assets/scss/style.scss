@@ -30,7 +30,7 @@ $highlight-font: #4a83f6;
   }
 
   .right {
-    background-image: url("src/assets/images/s1.png");
+    background-image: url("src/assets/images/01.png");
     height: 100vh;
     background-size: cover;
     background-repeat: no-repeat;
@@ -38,7 +38,7 @@ $highlight-font: #4a83f6;
 
   //right container of sign-in page
   .signin-right {
-    background-image: url("src/assets/images/b.png");
+    background-image: url("src/assets/images/banner.png");
     background-position: right;
     background-size: cover;
     background-repeat: no-repeat;
@@ -128,9 +128,8 @@ $highlight-font: #4a83f6;
 }
 
 .banner-container {
-  height: 50vh;
+  height: 60vh;
   margin-bottom: 20px;
-  // background-image: url("images/banner.png");
   background-position: top right;
   background-size: cover;
 
@@ -149,8 +148,8 @@ $highlight-font: #4a83f6;
 
 .card-container {
   img {
-    width: 200px;
-    height: 220px;
+    width: 12vw;
+    height: 30vh;
   }
 
   .title {
@@ -167,8 +166,9 @@ $highlight-font: #4a83f6;
       margin-top: 5vh;
 
       .left {
-        background: $primary-background;
+        background: #2f2f41;
         height: 51vh;
+        padding: 20px;
 
         .hide-scrollbar::-webkit-scrollbar {
           display: none;
@@ -254,7 +254,7 @@ $highlight-font: #4a83f6;
   .progress-bar {
     top: 7vh;
     left: 7%;
-    right: 7%
+    right: 7%;
   }
 }
 
@@ -271,7 +271,22 @@ $highlight-font: #4a83f6;
   color: white;
 }
 
+@media(min-width:1920px)
+{
+  .my-collection-container{
+    .right-section{
+      .hero-section{
+        .left{
+        height: 42vh;
+        }
+      }
+    }
+  }
 
+  .banner-container{
+    height: 50vh;
+  }
+}
 @media(min-width:768px) and (max-width:992px) {
   .banner-container {
     height: 40vh;
@@ -320,7 +335,7 @@ $highlight-font: #4a83f6;
   }
 
   .banner-container {
-    height: 35h;
+    height: 35vh;
 
     .details {
       .left {

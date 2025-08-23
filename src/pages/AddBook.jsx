@@ -2,7 +2,9 @@ import { useState, useEffect } from "react";
 import "../assets/scss/style.scss";
 import { addBook } from "../redux/bookSlice";
 import { useDispatch, useSelector } from "react-redux";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import first from "/src/assets/images/01.png";
+import { FaArrowLeft } from "react-icons/fa6";
 
 const AddBook = () => {
   const dispatch = useDispatch();
@@ -14,7 +16,7 @@ const AddBook = () => {
     author: "",
     pages: "",
     description:"",
-    url: "/images/01.png",
+    url: first,
   });
 
   useEffect(() => {
@@ -42,7 +44,12 @@ const AddBook = () => {
   };
 
   return (
-    <div className="row mx-0 d-flex justify-content-center align-items-center create-book-container">
+    <div className="row mx-0 d-flex justify-content-center align-items-around create-book-container">
+      <Link to={"/mycollection"} className="text-decoration-none my-2">
+        <span>
+          <FaArrowLeft /> Back
+        </span>
+      </Link>
       <div className="col-md-4 col-12 login-form">
         <div className="text-center brand">
           <h2 className="fs-1 fw-bolder">
