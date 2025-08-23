@@ -6,7 +6,7 @@ import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import { store } from "./redux/store.js";
 import { Provider } from "react-redux";
 
-import AppRouter from "../Utility/AppRouter.jsx";
+import AppRouter from "../src/utility/AppRouter.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
