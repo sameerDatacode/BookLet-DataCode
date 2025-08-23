@@ -22,13 +22,15 @@ You can **add books**, **add chapters inside each book**, and **track reading pr
 > Replace the below placeholders with actual screenshots from your project.
 
 ### 📌 Home / Book List Page
-![Book List Screenshot](./screenshots/book-list.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/02889729-e639-48b4-b255-f4b4e820914a" />
+
 
 ### 📌 Add Chapter Modal
-![Add Chapter Screenshot](./screenshots/add-chapter.png)
+<img width="1920" height="1080" alt="Screenshot (1079)" src="https://github.com/user-attachments/assets/cac49db0-40ce-4878-9ffa-1dffb96232b1" />
+
 
 ### 📌 Progress Tracking
-![Progress Screenshot](./screenshots/progress.png)
+<img width="1920" height="1080" alt="Screenshot (1078)" src="https://github.com/user-attachments/assets/99352aea-a65a-4e1b-8655-965b7fbf3a3b" />
 
 ---
 
@@ -64,6 +66,12 @@ booklet-website/
 │── README.md
 ```
 
+---
+##📓 Pre-Requisites
+List all the pre-requisites the system needs to develop this project.
+
+NodeJs
+NPM
 ---
 
 ## ⚙️ Getting Started
